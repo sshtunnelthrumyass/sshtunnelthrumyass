@@ -4,5 +4,5 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/views-2150-1E242A?style=flat&labelColor=1E242A" alt="Profile views" />
+  <img src="https://img.shields.io/badge/views-2151-1E242A?style=flat&labelColor=1E242A" alt="Profile views" />
 </p>
